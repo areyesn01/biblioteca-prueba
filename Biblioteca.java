@@ -13,6 +13,7 @@ public class Biblioteca {
     }
 
     public void mostrarLibro(){
+        System.out.println("Mostrando libros");
         for (Libro l: libros){
             System.out.println(l);
         }
