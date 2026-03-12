@@ -19,6 +19,10 @@ public class Biblioteca {
         }
     }
 
+    public void prestarLibro(Libro l) {
+        libros.remove(l);
+
+    }
 
 
 }
